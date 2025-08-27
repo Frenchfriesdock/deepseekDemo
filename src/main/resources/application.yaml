@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  ai:
+    openai:
+      api-key: sk-c7230b37b2644148845ea077b9498062
+      base-url: https://api.deepseek.com
+      chat:
+        options:
+          model: deepseek-chat
+
+
+  logging:
+    level:
+      org.springframework.ai: debug # AI对话的日志级别
+      com.hosiky.ai: debug # 本项目的日志级别
